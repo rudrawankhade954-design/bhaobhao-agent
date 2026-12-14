@@ -1,12 +1,11 @@
 # Render deployment checklist - Bhao Bhao agent
 
-Status: **prepared, deployment in progress.**
-
-This project is deployed directly to Render. It is not hosted on localhost and
-no background local server is required. Run tests in-process instead.
+Status: **live.** `https://bhaobhao-agent.onrender.com` - `/health` reports
+`provider_status: groq_ready`, WhatsApp disconnected and in-memory storage.
 
 - Repository: `rudrawankhade954-design/bhaobhao-agent`
-- Blueprint: `render.yaml`
+- Blueprint ID: `exs-dcfncdd6e07s73ddbnj0`
+- Blueprint file: `render.yaml`
 - Service name: `bhaobhao-agent`
 - Runtime: Python 3.13 (`.python-version`)
 - Plan: free
@@ -15,6 +14,9 @@ no background local server is required. Run tests in-process instead.
 - Auto-deploy: **disabled** (`autoDeploy: false`)
 
 ## 1. Before you start
+
+This project is deployed directly to Render. It is not hosted on localhost and
+no background local server is required. Run tests in-process instead.
 
 Confirm locally, without starting a server:
 
