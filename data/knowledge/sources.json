@@ -1,0 +1,38 @@
+[
+  {
+    "source": "https://bhaobhao.in/",
+    "type": "official_website",
+    "notes": "Homepage reviewed: in-home pet grooming positioning, 'Why choose Bhao Bhao' cards (expert stylists with 5+ years, pet-psychologist-curated gentle care, mess-free cleanup, flexible appointments), 3000+ customers / 50+ groomers / 4.9 rating counters, testimonials, contact details (+91-7900118109 phone and WhatsApp, contact@bhaobhao.in), booking links, and policy PDF links. No prices shown on the marketing homepage.",
+    "fetched": "2026-12-14"
+  },
+  {
+    "source": "https://app.bhaobhao.in/",
+    "type": "official_booking_app",
+    "notes": "Booking app homepage reviewed: four main services (Full Grooming ₹2,199, Hair & Hygiene ₹1,799, Bath & Hygiene ₹1,599, Basic shower ₹999), descriptions, durations and 'Price inclusive of taxes'. The public services API also listed add-ons and prices for Anti-tick Wash, Oats Bath, Mud Pack Therapy, Neem Bath, Signature Blueberry Facial, Oil Massage, 30-minute and 60-minute De-matting.",
+    "fetched": "2026-12-14"
+  },
+  {
+    "source": "https://app.bhaobhao.in/auth/booking",
+    "type": "official_booking_flow",
+    "notes": "Booking flow reviewed: service, add-on, pet, location, schedule and confirm steps; address and six-digit pincode serviceability check; morning slots 10 AM-12 PM and afternoon slots 12 PM-6 PM; 'Require 4-hour advance notice'. No account was created and no booking was submitted.",
+    "fetched": "2026-12-14"
+  },
+  {
+    "source": "https://bhaobhao.in/assets/Cancellation_Policy.pdf",
+    "type": "official_policy_document",
+    "notes": "Cancellation Policy reviewed: free cancellation more than 12 hours before the service, ₹200 within 12 hours, ₹300 within 5 hours, and no fee if a professional is not assigned.",
+    "fetched": "2026-12-14"
+  },
+  {
+    "source": "https://bhaobhao.in/assets/Terms_and_Conditions.pdf",
+    "type": "official_terms_document",
+    "notes": "Terms and Conditions (last updated 16 May 2025) reviewed: Furry Faces Private Limited, trade name Bhao Bhao; registered address 003, 5th Floor, Lotus House, Vitthaldas Thackarsey Marg, New Marine Lines, Mumbai 400020; account required; booking confirmation by SMS, email or push; payment methods including cards, net banking, wallets, UPI and cash on completion; charges inclusive of taxes but final bill may include additional fees; charges final and non-refundable unless determined otherwise or required by law.",
+    "fetched": "2026-12-14"
+  },
+  {
+    "source": "https://bhaobhao.in/assets/Privacy_Policy.pdf",
+    "type": "official_policy_document",
+    "notes": "Privacy Policy reviewed: categories of account, contact, booking, location and payment-related information, purposes including service delivery, quality control, analytics and communications.",
+    "fetched": "2026-12-14"
+  }
+]

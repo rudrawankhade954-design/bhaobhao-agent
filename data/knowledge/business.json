@@ -1,0 +1,347 @@
+{
+  "name": "Bhao Bhao",
+  "website": "https://bhaobhao.in/",
+  "website_status": "Bhao Bhao publishes an official marketing website at bhaobhao.in and a booking app at app.bhaobhao.in. The marketing site, booking app, Privacy Policy, Cancellation Policy and Terms and Conditions were reviewed for this demo build on 2026-12-14. Service names, inclusions, durations, current listed prices, appointment windows, cancellation fees, contact details and the registered address come from those pages. Live appointment availability, pincode serviceability for a specific address, groomer assignment and payment status must be confirmed in the booking app.",
+  "facts": [
+    {
+      "key": "identity",
+      "value": "Bhao Bhao (also written BhaoBhao) is an in-home pet grooming service in Mumbai, offering salon-like grooming for dogs and cats at the customer's home. It is operated under the trade name Bhao Bhao by Furry Faces Private Limited.",
+      "confidence": "verified_on_official_website_and_terms",
+      "note": "Homepage describes 'In-home pet grooming experts' and 'Salon-like pet grooming within the comfort of your home'. The Terms name Furry Faces Private Limited with the common trade name Bhao Bhao.",
+      "source_url": "https://bhaobhao.in/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "The business describes itself this way; confirm current services and coverage in the booking app."
+    },
+    {
+      "key": "legal_entity",
+      "value": "Furry Faces Private Limited, trading as Bhao Bhao, with its registered address at 003, 5th Floor, Lotus House, Vitthaldas Thackarsey Marg, New Marine Lines, Mumbai 400020, India.",
+      "confidence": "verified_in_terms_and_conditions",
+      "note": "Registered address and legal entity stated in the Terms and Conditions (last updated 16 May 2025). The site spells the road 'Vitthaldas Thackarsey Marg'.",
+      "source_url": "https://bhaobhao.in/assets/Terms_and_Conditions.pdf",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "This is the registered office in the Terms, not a grooming salon that customers visit. Grooming is provided at the customer's home."
+    },
+    {
+      "key": "location",
+      "value": "Bhao Bhao provides grooming at the customer's home in Mumbai. Its registered office is 003, 5th Floor, Lotus House, Vitthaldas Thackarsey Marg, New Marine Lines, Mumbai 400020.",
+      "confidence": "verified_on_official_website_and_terms",
+      "note": "Homepage describes an in-home service. The registered office is stated in the Terms and Conditions.",
+      "source_url": "https://bhaobhao.in/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Do not describe the registered office as a salon open to customers. Whether Bhao Bhao can reach a particular address depends on the pincode check at booking."
+    },
+    {
+      "key": "service_area",
+      "value": "Grooming is provided at the customer's home. The booking flow asks for a full address and a six-digit pincode and checks whether that pincode is serviceable. No public list of covered areas or pincodes is published.",
+      "confidence": "verified_in_booking_flow",
+      "note": "The booking app's location step shows a map, address fields, a six-digit pincode check and the message 'The entered pincode does not seem to be valid or serviceable.'",
+      "source_url": "https://app.bhaobhao.in/auth/booking",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot check serviceability for an address. The customer must enter the pincode in the booking app to see whether it is covered."
+    },
+    {
+      "key": "phone",
+      "value": "+91 7900118109",
+      "confidence": "verified_on_official_website",
+      "note": "Phone number shown in the Contact section of the official website.",
+      "source_url": "https://bhaobhao.in/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot place calls."
+    },
+    {
+      "key": "whatsapp",
+      "value": "+91 7900118109 (wa.me/917900118109)",
+      "confidence": "verified_on_official_website",
+      "note": "The website's WhatsApp contact card opens wa.me/917900118109.",
+      "source_url": "https://bhaobhao.in/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "This prototype is not connected to WhatsApp and cannot send messages."
+    },
+    {
+      "key": "email",
+      "value": "contact@bhaobhao.in",
+      "confidence": "verified_on_official_website",
+      "note": "Email support address shown on the official website and in the Terms and Conditions.",
+      "source_url": "https://bhaobhao.in/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot send email."
+    },
+    {
+      "key": "website",
+      "value": "https://bhaobhao.in/ (marketing site) and https://app.bhaobhao.in/ (booking app)",
+      "confidence": "verified_on_official_website",
+      "note": "The official marketing site links to the booking app at app.bhaobhao.in.",
+      "source_url": "https://bhaobhao.in/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot submit a booking or change anything in the booking app."
+    },
+    {
+      "key": "hours",
+      "value": "The booking app shows appointment slots between 10:00 AM and 6:00 PM, split into Morning (10 AM to 12 PM) and Afternoon (12 PM to 6 PM), and asks for at least 4 hours' advance notice. No general opening hours are published.",
+      "confidence": "verified_in_booking_flow",
+      "note": "The schedule step lists morning and afternoon slots and states 'Require 4-hour advance notice.'",
+      "source_url": "https://app.bhaobhao.in/auth/booking",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "These are bookable appointment windows, not a guarantee that a slot is free. Live availability must be checked in the booking app."
+    },
+    {
+      "key": "services",
+      "value": "Four main in-home grooming services are listed: Full Grooming (bath, blow-dry, full haircut, nail cut, ear clean and teeth clean, about 2 hours); Hair & Hygiene (body haircut, face haircut, sanitary trim, nail cut, ear clean and teeth clean, about 1 hour 15 minutes); Bath & Hygiene (bath, blow-dry, sanitary trim, nail cut, ear clean and teeth clean, about 1 hour); and Basic shower (bath and blow-dry, about 45 minutes). Add-ons listed include Anti-tick Wash, Oats Bath, Mud Pack Therapy, Neem Bath, Signature Blueberry Facial, Oil Massage, and De-matting for 30 or 60 minutes.",
+      "confidence": "verified_on_official_booking_app",
+      "note": "Service names, descriptions and durations from the booking app's service and add-on lists.",
+      "source_url": "https://app.bhaobhao.in/auth/booking",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Descriptions are listings only; suitability for a particular pet and the final service must be confirmed at booking."
+    },
+    {
+      "key": "pets",
+      "value": "The listed grooming services accept both dogs and cats, including the breeds and pet types shown in the booking app.",
+      "confidence": "verified_on_official_booking_app",
+      "note": "The booking app's services list Dog and Cat as pet types.",
+      "source_url": "https://app.bhaobhao.in/auth/booking",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Confirm your pet's suitability and any breed-specific needs at booking."
+    },
+    {
+      "key": "pricing",
+      "value": "The booking app lists current prices, inclusive of taxes, of ₹2,199 for Full Grooming, ₹1,799 for Hair & Hygiene, ₹1,599 for Bath & Hygiene and ₹999 for Basic shower. Listed add-on prices are ₹299 for Anti-tick Wash, ₹799 for Oats Bath, ₹799 for Mud Pack Therapy, ₹799 for Neem Bath, ₹799 for Signature Blueberry Facial, ₹299 for Oil Massage, ₹499 for 30-minute De-matting and ₹899 for 60-minute De-matting.",
+      "confidence": "verified_on_official_booking_app",
+      "note": "Prices read from the booking app's service cards and pricing records on 2026-12-14. The cards also display a higher MRP, and state 'Price inclusive of taxes'.",
+      "source_url": "https://app.bhaobhao.in/auth/booking",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Published booking-app prices only. The final price is the one shown at checkout and may change; this prototype cannot confirm a price, discount or fee."
+    },
+    {
+      "key": "booking",
+      "value": "Bookings are made on the Bhao Bhao booking app at app.bhaobhao.in by creating an account and choosing a service, add-ons, pet details, address, date and time slot. The app checks whether the pincode is serviceable and, per the Terms, confirmation is sent by SMS, email or push notification. No live calendar or slot selection is available through this prototype.",
+      "confidence": "verified_on_official_booking_app_and_terms",
+      "note": "Booking flow steps and confirmation wording from the booking app and Terms and Conditions.",
+      "source_url": "https://app.bhaobhao.in/auth/booking",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot create an account, submit a booking, hold a slot or confirm an appointment."
+    },
+    {
+      "key": "payment",
+      "value": "The Terms list credit cards, debit cards, net banking, wallets, UPI or cash on completion as possible payment methods, subject to availability, with charges and fees shown at booking. Charges and fees are stated to be inclusive of applicable taxes, and the final bill may include additional charges such as a safety, warranty, insurance or service-professional welfare fee.",
+      "confidence": "verified_in_terms_and_conditions",
+      "note": "Pricing, fees and payment terms in the Terms and Conditions.",
+      "source_url": "https://bhaobhao.in/assets/Terms_and_Conditions.pdf",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot take payments, hold a deposit or confirm payment status."
+    },
+    {
+      "key": "cancellation",
+      "value": "The published Cancellation Policy states no fee when a booking is cancelled more than 12 hours before the service, ₹200 within 12 hours of the service, and ₹300 within 5 hours of the service, with no fee if a professional has not been assigned. The Terms also state that bookings cancelled before confirmation are not charged.",
+      "confidence": "verified_in_cancellation_policy_and_terms",
+      "note": "Cancellation Policy PDF and Terms and Conditions.",
+      "source_url": "https://bhaobhao.in/assets/Cancellation_Policy.pdf",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot cancel or reschedule a booking or process a fee or refund. The booking app and Bhao Bhao confirm the fee that applies."
+    },
+    {
+      "key": "refunds",
+      "value": "The Terms state that charges and fees paid are final and non-refundable unless Bhao Bhao determines otherwise or applicable law requires a refund.",
+      "confidence": "verified_in_terms_and_conditions",
+      "note": "Pricing, fees and payment section of the Terms and Conditions.",
+      "source_url": "https://bhaobhao.in/assets/Terms_and_Conditions.pdf",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot process or promise a refund. Bhao Bhao handles refunds under its Terms and applicable law."
+    },
+    {
+      "key": "privacy",
+      "value": "A Privacy Policy is published and the Terms describe collection of account, contact, booking, location and payment-related information for providing the service, quality control, analytics and communications.",
+      "confidence": "verified_in_privacy_policy_and_terms",
+      "note": "Privacy Policy PDF and Terms and Conditions consent-to-use-data section.",
+      "source_url": "https://bhaobhao.in/assets/Privacy_Policy.pdf",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "This prototype stores no customer data on disk; any privacy request must go to Bhao Bhao."
+    },
+    {
+      "key": "service_claims",
+      "value": "The website says the service is 'India's top rated pet grooming service', trusted by 3000+ customers, with 50+ expert groomers, a 4.9 average rating, and groomers with 5+ years of experience. It also says care is curated with pet psychologists and that the team cleans up after every service.",
+      "confidence": "stated_on_official_website",
+      "note": "Marketing claims and counters on the homepage.",
+      "source_url": "https://bhaobhao.in/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "These are the business's own marketing claims, not independently verified ratings or guarantees."
+    }
+  ],
+  "packages": [
+    {
+      "label": "Full Grooming",
+      "includes": "Bath, blow-dry, full haircut, nail cut, ear clean and teeth clean; about 2 hours",
+      "where": "At the customer's home",
+      "price": "₹2,199",
+      "confidence": "verified_on_official_booking_app",
+      "note": "Current price on the booking app; a higher MRP is also displayed. Price inclusive of taxes.",
+      "source_url": "https://app.bhaobhao.in/auth/booking",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Listed on the Bhao Bhao booking app on 2026-12-14; confirm the current price and inclusions at checkout."
+    },
+    {
+      "label": "Hair & Hygiene",
+      "includes": "Body haircut, face haircut, sanitary trim, nail cut, ear clean and teeth clean; about 1 hour 15 minutes",
+      "where": "At the customer's home",
+      "price": "₹1,799",
+      "confidence": "verified_on_official_booking_app",
+      "note": "Current price on the booking app; a higher MRP is also displayed. Price inclusive of taxes.",
+      "source_url": "https://app.bhaobhao.in/auth/booking",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Listed on the Bhao Bhao booking app on 2026-12-14; confirm the current price and inclusions at checkout."
+    },
+    {
+      "label": "Bath & Hygiene",
+      "includes": "Bath, blow-dry, sanitary trim, nail cut, ear clean and teeth clean; about 1 hour",
+      "where": "At the customer's home",
+      "price": "₹1,599",
+      "confidence": "verified_on_official_booking_app",
+      "note": "Current price on the booking app; a higher MRP is also displayed. Price inclusive of taxes.",
+      "source_url": "https://app.bhaobhao.in/auth/booking",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Listed on the Bhao Bhao booking app on 2026-12-14; confirm the current price and inclusions at checkout."
+    },
+    {
+      "label": "Basic shower",
+      "includes": "Bath and blow-dry; about 45 minutes",
+      "where": "At the customer's home",
+      "price": "₹999",
+      "confidence": "verified_on_official_booking_app",
+      "note": "Current price on the booking app; a higher MRP is also displayed. Price inclusive of taxes.",
+      "source_url": "https://app.bhaobhao.in/auth/booking",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Listed on the Bhao Bhao booking app on 2026-12-14; confirm the current price and inclusions at checkout."
+    },
+    {
+      "label": "Anti-tick Wash add-on",
+      "includes": "Medicated anti-tick bath to help remove ticks and fleas; about 30 minutes",
+      "where": "At the customer's home",
+      "price": "₹299",
+      "confidence": "verified_on_official_booking_app",
+      "note": "Listed add-on price for the sizes shown in the booking app. Price inclusive of taxes.",
+      "source_url": "https://app.bhaobhao.in/auth/booking",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Listed on the Bhao Bhao booking app on 2026-12-14; confirm the current add-on price and suitability at checkout."
+    },
+    {
+      "label": "Oats Bath add-on",
+      "includes": "Soothing oat-based bath for dry or irritated skin; about 40 minutes",
+      "where": "At the customer's home",
+      "price": "₹799",
+      "confidence": "verified_on_official_booking_app",
+      "note": "Listed add-on price for the sizes shown in the booking app. Price inclusive of taxes.",
+      "source_url": "https://app.bhaobhao.in/auth/booking",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Listed on the Bhao Bhao booking app on 2026-12-14; confirm the current add-on price and suitability at checkout."
+    },
+    {
+      "label": "Mud Pack Therapy add-on",
+      "includes": "Detoxifying mud pack treatment for coat and skin; about 45 minutes",
+      "where": "At the customer's home",
+      "price": "₹799",
+      "confidence": "verified_on_official_booking_app",
+      "note": "Listed add-on price for the sizes shown in the booking app. Price inclusive of taxes.",
+      "source_url": "https://app.bhaobhao.in/auth/booking",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Listed on the Bhao Bhao booking app on 2026-12-14; confirm the current add-on price and suitability at checkout."
+    },
+    {
+      "label": "Neem Bath add-on",
+      "includes": "Herbal neem bath described as antibacterial for skin hygiene; about 40 minutes",
+      "where": "At the customer's home",
+      "price": "₹799",
+      "confidence": "verified_on_official_booking_app",
+      "note": "Listed add-on price for the sizes shown in the booking app. Price inclusive of taxes.",
+      "source_url": "https://app.bhaobhao.in/auth/booking",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Listed on the Bhao Bhao booking app on 2026-12-14; confirm the current add-on price and suitability at checkout. This is not medical advice."
+    },
+    {
+      "label": "Signature Blueberry Facial add-on",
+      "includes": "Gentle blueberry facial to cleanse and freshen the face; about 30 minutes",
+      "where": "At the customer's home",
+      "price": "₹799",
+      "confidence": "verified_on_official_booking_app",
+      "note": "Listed add-on price for the sizes shown in the booking app. Price inclusive of taxes.",
+      "source_url": "https://app.bhaobhao.in/auth/booking",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Listed on the Bhao Bhao booking app on 2026-12-14; confirm the current add-on price and suitability at checkout."
+    },
+    {
+      "label": "Oil Massage add-on",
+      "includes": "Relaxing oil massage for circulation and coat condition; about 30 minutes",
+      "where": "At the customer's home",
+      "price": "₹299",
+      "confidence": "verified_on_official_booking_app",
+      "note": "Listed add-on price for the sizes shown in the booking app. Price inclusive of taxes.",
+      "source_url": "https://app.bhaobhao.in/auth/booking",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Listed on the Bhao Bhao booking app on 2026-12-14; confirm the current add-on price and suitability at checkout."
+    },
+    {
+      "label": "De-matting (30 mins) add-on",
+      "includes": "Quick de-matting for lightly tangled fur; about 30 minutes",
+      "where": "At the customer's home",
+      "price": "₹499",
+      "confidence": "verified_on_official_booking_app",
+      "note": "Listed add-on price for the sizes shown in the booking app. Price inclusive of taxes.",
+      "source_url": "https://app.bhaobhao.in/auth/booking",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Listed on the Bhao Bhao booking app on 2026-12-14; confirm the current add-on price and suitability at checkout."
+    },
+    {
+      "label": "De-matting (60 mins) add-on",
+      "includes": "De-matting for heavier tangles; about 60 minutes",
+      "where": "At the customer's home",
+      "price": "₹899",
+      "confidence": "verified_on_official_booking_app",
+      "note": "Listed add-on price for the sizes shown in the booking app. Price inclusive of taxes.",
+      "source_url": "https://app.bhaobhao.in/auth/booking",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Listed on the Bhao Bhao booking app on 2026-12-14; confirm the current add-on price and suitability at checkout."
+    }
+  ],
+  "promotions": [],
+  "unknown_topics": [
+    "live appointment availability, open slots, waiting times and same-day bookings",
+    "whether a specific address, area or pincode is serviceable, beyond the booking app's pincode check",
+    "confirmed bookings, slot reservations, groomer assignment, arrival times and payment status",
+    "discounts, promo codes, MRP reductions, package deals and limited-time offers",
+    "extra fees, safety fees, warranty fees, insurance fees, welfare fees and final checkout totals",
+    "cancellation fee decisions, refunds, rescheduling and no-show outcomes",
+    "medical, skin, parasite, allergy or vaccination advice, or claims that a grooming product treats a condition",
+    "individual groomer names, backgrounds, police checks, experience beyond the website's general claim, or assignment",
+    "product brand names, ingredient lists and allergen contents",
+    "insurance, liability, compensation and dispute outcomes",
+    "human handoff, callbacks and message forwarding"
+  ]
+}
