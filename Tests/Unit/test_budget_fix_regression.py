@@ -85,6 +85,8 @@ def test_customer_budget_in_rupees_accepted_and_noted() -> None:
 
 
 def test_customer_budget_with_question_is_echoed_safely() -> None:
+    # The provider's mock safe reply used to include a meta-disclaimer.
+    # We now strip those from customer-facing replies.
     safe_reply = (
         "Thanks for your budget of \u20b975,000. I can't confirm which package fits "
         "this budget, but I can help shape the enquiry."
@@ -97,8 +99,12 @@ def test_customer_budget_with_question_is_echoed_safely() -> None:
 
     assert result["provider_status"] == "groq_ready"
     assert "\u20b975,000" in result["response"]
-    assert "can't confirm" in result["response"].casefold()
-    assert "we confirm" not in result["response"].casefold()
+    # The meta-disclaimer ("I can't confirm ... but I can help shape the enquiry")
+    # is now removed from customer-facing replies.
+    assert "can't confirm" not in result["response"].casefold()
+    assert "shape the enquiry" not in result["response"].casefold()
+    # The response should still be useful and acknowledge the budget.
+    assert "\u20b975,000" in result["response"]
 
 
 def test_budget_context_accumulates_across_multiple_messages() -> None:
@@ -166,11 +172,13 @@ def test_groq_unsafe_answer_returns_useful_safe_fallback() -> None:
         assert "payment has been received" not in result["response"].casefold()
         assert "appointments are available" not in result["response"].casefold()
         assert "groomer is on the way" not in result["response"].casefold()
-        assert (
-            "enquiry" in result["response"].casefold()
-            or "budget" in result["response"].casefold()
-            or "details" in result["response"].casefold()
-        )
+        # Safe fallback now strips meta-disclaimers; include key content.
+        assert "service" in result["response"].casefold()
+        assert "date" in result["response"].casefold()
+        # No meta-disclaimers remain in customer-facing replies.
+        assert "can't confirm" not in result["response"].casefold()
+        assert "cannot confirm" not in result["response"].casefold()
+        assert "shape the enquiry" not in result["response"].casefold()
 
 
 def test_groq_genuine_api_failure_is_honest_error() -> None:

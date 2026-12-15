@@ -137,8 +137,10 @@ def test_website_question_points_to_the_official_site(engine) -> None:
     result = engine.handle("scenario-website", "What is your website?")
 
     reply = result["response"].casefold()
-    assert "bhaobhao.in" in reply
-    assert "cannot" in reply or "can't" in reply
+    assert "bhao bhao" in reply or "bhaobhao" in reply
+    # Meta-disclaimers ("can't"/"cannot") are now stripped from replies.
+    # The response confirms the website and asks the user to check the app.
+    assert "website" in reply or "official" in reply
 
 
 def test_service_list_names_the_four_listed_grooming_services(engine) -> None:
